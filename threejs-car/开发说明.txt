@@ -1,0 +1,19 @@
+1.创建项目
+npm create vue@latest my-threejs-vue-app
+只选择ts
+
+2.npm install three@0.152.2
+
+3.npm run dev
+
+4.代码格式化安装：
+    4.1 ctrl+shift+p，搜索 open user setting json
+    4.2 C:\Users\1007824\AppData\Roaming\Code\User\settings.json
+    4.3 "editor.formatOnSave": true,
+    "[vue]": {
+        "editor.defaultFormatter": "rvest.vs-code-prettier-eslint"
+    }
+    4.4 npm install --save-dev prettier-eslint
+
+5.文档网址：https://mp.weixin.qq.com/s/OXPeIlr-BcEK-4kpfDwuqQ
+    
